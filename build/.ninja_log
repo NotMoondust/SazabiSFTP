@@ -1,0 +1,18 @@
+# ninja log v7
+2	29	1797616870873404398	SazabiSFTP_autogen/timestamp	8653cf5911d85db3
+2	29	1797616870873404398	SazabiSFTP_autogen/mocs_compilation.cpp	8653cf5911d85db3
+2	29	1797616870873404398	/home/Terra/cpp/sazabisftp/build/SazabiSFTP_autogen/timestamp	8653cf5911d85db3
+2	29	1797616870873404398	/home/Terra/cpp/sazabisftp/build/SazabiSFTP_autogen/mocs_compilation.cpp	8653cf5911d85db3
+44	61	1797616420379395679	CMakeFiles/SazabiSFTP.dir/SazabiSFTP_autogen/mocs_compilation.cpp.o	1df52b41a2e408b
+30	2244	1797616870904850253	CMakeFiles/SazabiSFTP.dir/src/main.cpp.o	42c27370f11bba81
+2244	2626	1797616873113404484	SazabiSFTP	25e2c45e7e824b69
+2	210	1797617305302069526	build.ninja	2553f8e006ee4403
+2	210	1797617305302069526	/home/Terra/cpp/sazabisftp/build/cmake_install.cmake	2553f8e006ee4403
+2	28	1797617305316754682	SazabiSFTP_autogen/timestamp	8653cf5911d85db3
+2	28	1797617305316754682	SazabiSFTP_autogen/mocs_compilation.cpp	8653cf5911d85db3
+2	28	1797617305316754682	/home/Terra/cpp/sazabisftp/build/SazabiSFTP_autogen/timestamp	8653cf5911d85db3
+2	28	1797617305316754682	/home/Terra/cpp/sazabisftp/build/SazabiSFTP_autogen/mocs_compilation.cpp	8653cf5911d85db3
+28	50	1797617305363421351	.qt/rcc/qrc_SazabiSFTP_images.cpp	60900b41e5a09e2b
+28	50	1797617305363421351	/home/Terra/cpp/sazabisftp/build/.qt/rcc/qrc_SazabiSFTP_images.cpp	60900b41e5a09e2b
+51	107	1797617305366754683	CMakeFiles/SazabiSFTP.dir/build/.qt/rcc/qrc_SazabiSFTP_images.cpp.o	abe5de2e6cb340a1
+107	522	1797617305425937824	SazabiSFTP	bd57de13c2b9318b

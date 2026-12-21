@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/">
+    <file alias="resources/Sazabi.png">/home/Terra/cpp/sazabisftp/resources/Sazabi.png</file>
+  </qresource>
+</RCC>
+

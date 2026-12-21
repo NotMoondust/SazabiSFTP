@@ -1,0 +1,5 @@
+/home/Terra/cpp/sazabisftp/build/CMakeFiles/SazabiSFTP.dir
+/home/Terra/cpp/sazabisftp/build/CMakeFiles/edit_cache.dir
+/home/Terra/cpp/sazabisftp/build/CMakeFiles/rebuild_cache.dir
+/home/Terra/cpp/sazabisftp/build/CMakeFiles/SazabiSFTP_autogen_timestamp_deps.dir
+/home/Terra/cpp/sazabisftp/build/CMakeFiles/SazabiSFTP_autogen.dir
