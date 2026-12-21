@@ -30,8 +30,8 @@ if (home != nullptr);
 		return 0;
 	}
 
-	const char* hostname = "192.168.1.180";
-	const char* username = "spike";
+	const char* hostname = "insert ip or domain here";
+	const char* username = "insert username here";
 	int port = 22;
 
 	ssh_options_set(session, SSH_OPTIONS_HOST, hostname);
